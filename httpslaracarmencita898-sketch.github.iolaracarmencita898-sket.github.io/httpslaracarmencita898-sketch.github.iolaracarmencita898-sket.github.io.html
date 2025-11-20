@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pluriculturalidad del Ecuador — Recursos y Tablas</title>
+  <style>
+    :root{
+      --accent-1:#0b5d5d;
+      --accent-2:#115d9a;
+      --accent-3:#a82f4b;
+      --accent-4:#ef8a3d;
+      --muted:#f4f6f7;
+      --text:#0f1723;
+      --maxw:1100px;
+    }
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;line-height:1.6;color:var(--text);background:linear-gradient(180deg,#fff 0%, #f8fbfc 100%);padding:20px}
+    .container{max-width:var(--maxw);margin:0 auto;background:white;padding:28px;border-radius:12px;box-shadow:0 10px 30px rgba(12,20,30,0.08)}
+    header{display:flex;gap:18px;align-items:center;margin-bottom:20px}
+    header img{width:84px;height:84px;border-radius:8px;object-fit:cover;border:3px solid var(--accent-2)}
+    header h1{margin:0;font-size:1.6rem}
+    nav{margin-bottom:20px}
+    nav a{margin-right:12px;text-decoration:none;padding:8px 12px;border-radius:8px;background:var(--muted);color:var(--text);font-weight:600}
+    section{margin-bottom:26px}
+    h2{color:var(--accent-1);margin-top:6px}
+    p.lead{background:#eef9f9;padding:10px;border-left:4px solid var(--accent-1);border-radius:6px}
+
+    /* Table styles */
+    table{width:100%;border-collapse:collapse;margin:14px 0;font-size:0.95rem}
+    th, td{padding:10px;border:1px solid rgba(15,23,35,0.08);text-align:left}
+    th{background:#f1f5f9;font-weight:700}
+
+    /* Colored table variants */
+    .tbl-andes th{background:linear-gradient(90deg,#c2e9fb,#a1c4fd)}
+    .tbl-sierra th{background:linear-gradient(90deg,#ffe29f,#ffa99f)}
+    .tbl-amazonia th{background:linear-gradient(90deg,#b9f6ca,#66d19e)}
+    .tbl-costas th{background:linear-gradient(90deg,#ffd6f0,#ff9fb4)}
+    .tbl-galapagos th{background:linear-gradient(90deg,#d7f0ff,#b6f0e1)}
+
+    .stripe tbody tr:nth-child(odd){background:linear-gradient(90deg,rgba(0,0,0,0.02),transparent)}
+
+    /* Responsive */
+    @media (max-width:720px){
+      header{flex-direction:column;align-items:flex-start}
+      nav a{display:inline-block;margin-bottom:8px}
+      table, thead, tbody, th, td, tr{display:block}
+      thead{display:none}
+      tr{margin-bottom:12px;border:1px solid rgba(0,0,0,0.04);padding:10px;border-radius:8px}
+      td{border:none;padding:6px}
+      td:before{content:attr(data-label);font-weight:700;display:block;margin-bottom:4px}
+    }
+
+    footer{font-size:0.9rem;color:#334155;margin-top:18px;border-top:1px dashed #e6eef6;padding-top:12px}
+    .toc{background:#fcfcff;padding:10px;border-radius:8px;border-left:3px solid var(--accent-2);margin-bottom:12px}
+    .note{font-size:0.9rem;color:#334155;background:#fff8e6;padding:10px;border-radius:8px;border-left:3px solid var(--accent-4)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="Bandera.png" alt="Bandera de Ecuador">
+      <div>
+        <h1>Pluriculturalidad del Ecuador</h1>
+        <p style="margin:6px 0 0;">Una página extensa que explora las raíces culturales, lenguas, tradiciones y diversidad regional de Ecuador. Contiene tablas informativas de colores para facilitar la lectura.</p>
+      </div>
+    </header>
+
+    <nav>
+      <a href="#intro">Introducción</a>
+      <a href="#regiones">Regiones</a>
+      <a href="#etnias">Principales pueblos y etnias</a>
+      <a href="#lenguas">Lenguas</a>
+      <a href="#festivales">Festivales y tradiciones</a>
+      <a href="#gastronomia">Gastronomía</a>
+      <a href="#retos">Retos y políticas</a>
+      <a href="#bibliografia">Bibliografía</a>
+    </nav>
+
+    <section id="intro">
+      <h2>Introducción</h2>
+      <p class="lead">La <strong>pluriculturalidad</strong> en Ecuador se manifiesta en la coexistencia de múltiples pueblos, lenguas, formas de organización social y prácticas culturales que conviven en un mismo territorio. Reconocer y valorar esa diversidad es imprescindible para construir políticas públicas inclusivas y una identidad nacional respetuosa de las diferencias.</p>
+
+      <p>En esta página encontrarás información organizada por regiones —Costa, Sierra, Amazonía, Galápagos y Andes—, tablas con datos sobre las principales etnias y lenguas, descripciones de festividades y ejemplos de expresiones culturales. Las tablas usan colores distintos para facilitar la asociación visual de cada región y su patrimonio cultural.</p>
+    </section>
+
+    <section id="regiones">
+      <h2>Regiones geográficas y culturales</h2>
+      <p>Ecuador se divide tradicionalmente en cuatro regiones continentales y un archipiélago insular. Cada región tiene características climáticas, históricas y culturales que han influido en la formación de identidades locales.</p>
+
+      <table class="tbl-andes stripe" aria-labelledby="tabla-regiones">
+        <caption style="text-align:left;font-weight:700;margin-bottom:8px">Resumen de regiones</caption>
+        <thead>
+          <tr><th>Región</th><th>Descripción general</th><th>Características culturales</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Costa</td>
+            <td>Zona litoral con clima tropical y economía basada en agricultura, pesca y comercio.</td>
+            <td>Fuerte influencia afroecuatoriana y mestiza; música: marimba, bomba; gastronomía: ceviche, encebollado.</td>
+          </tr>
+          <tr>
+            <td>Sierra / Andes</td>
+            <td>Zona montañosa y fértil; centro histórico de las culturas andinas y de la colonización española.</td>
+            <td>Tradiciones indígenas fuertes (tejeduría, agricultura andina); música: sanjuanito; festividades como Inti Raymi y Semana Santa.</td>
+          </tr>
+          <tr>
+            <td>Amazonía</td>
+            <td>Bosques tropicales con gran biodiversidad y comunidades indígenas con modos de vida tradicionales.</td>
+            <td>Cultura indígena amazónica muy variada: uso de plantas medicinales, chamanismo, conocimiento ecológico ancestral.</td>
+          </tr>
+          <tr>
+            <td>Galápagos</td>
+            <td>Archipiélago insular con ecosistemas únicos y una población dedicada al turismo científico y ecológico.</td>
+            <td>Fuerte vínculo con la conservación; prácticas locales ligadas al mar y ecoturismo.</td>
+          </tr>
+        </tbody>
+      </table>
+
+    </section>
+
+    <section id="etnias">
+      <h2>Principales pueblos, nacionalidades y etnias</h2>
+      <p>La riqueza humana del país se expresa en diversidad étnica: pueblos indígenas de la Sierra (como los kichwa y shuar), comunidades afrodescendientes en la Costa y Chocó, y poblaciones mestizas urbanas y rurales. A continuación, una tabla con algunas de las principales agrupaciones y sus rasgos distintivos.</p>
+
+      <table class="tbl-sierra stripe" aria-label="Tabla etnias">
+        <thead>
+          <tr><th>Pueblo / Grupo</th><th>Región</th><th>Rasgos culturales</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Kichwa</td>
+            <td>Sierra y Amazonía</td>
+            <td>Sistemas de agricultura (chacras), lenguas kichwa, rituales agrícolas, textilería tradicional.</td>
+          </tr>
+          <tr>
+            <td>Shuar</td>
+            <td>Amazonía</td>
+            <td>Organización en clanes, medicina tradicional, cosmología propia y resistencia histórica frente a la colonización.</td>
+          </tr>
+          <tr>
+            <td>Achuar</td>
+            <td>Amazonía</td>
+            <td>Conocimientos sobre plantas medicinales, caza y pesca, ritos comunitarios.</td>
+          </tr>
+          <tr>
+            <td>Montubio</td>
+            <td>Costa</td>
+            <td>Cultura rurales costera con tradición ganadera, festivales de jolgorio, música y bailes propios.</td>
+          </tr>
+          <tr>
+            <td>Afroecuatorianos (Esmeraldas y Chota)</td>
+            <td>Costa</td>
+            <td>Música de marimba y bomba, tradiciones culinarias propias, resistencias históricas y comunitarias.</td>
+          </tr>
+          <tr>
+            <td>Mestizos</td>
+            <td>Todo el país</td>
+            <td>Fusionan tradiciones indígenas, africanas y europeas; mayor presencia en áreas urbanas.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="lenguas">
+      <h2>Lenguas y plurilingüismo</h2>
+      <p>Ecuador es plurilingüe: además del español, existen múltiples lenguas indígenas que forman parte del patrimonio inmaterial del país. La Constitución reconoce la interculturalidad y la plurilingüidad. A continuación una tabla con algunas lenguas y su situación (nota: las cifras dependen de censos y estudios sociolingüísticos).</p>
+
+      <table class="tbl-amazonia stripe" aria-label="Tabla lenguas">
+        <thead>
+          <tr><th>Lengua</th><th>Familia</th><th>Regiones donde se habla</th><th>Situación</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Kichwa</td>
+            <td>Quechua</td>
+            <td>Sierra (varias provincias) y Amazonía</td>
+            <td>Amplia difusión; usado en comunidades y proyectos educativos interculturales.</td>
+          </tr>
+          <tr>
+            <td>Shuar</td>
+            <td>Jivaroana</td>
+            <td>Amazonía (Morona Santiago, Zamora Chinchipe)</td>
+            <td>Vital en comunidades; esfuerzos por revitalizar y documentar la lengua.</td>
+          </tr>
+          <tr>
+            <td>Achuar</td>
+            <td>Jivaroana</td>
+            <td>Amazonía</td>
+            <td>Hablantes concentrados; programas locales de educación bilingüe.</td>
+          </tr>
+          <tr>
+            <td>Manta–Manabí / Cultura Montubia (dialectos)</td>
+            <td>Varias influencias</td>
+            <td>Costa</td>
+            <td>Formas dialectales y expresiones orales propias del litoral.</td>
+          </tr>
+          <tr>
+            <td>Lenguas minoritarias (ex: Secoya, Siona, Cofán)</td>
+            <td>Varios</td>
+            <td>Amazonía</td>
+            <td>Vulnerables o con pocos hablantes; proyectos de documentación y preservación.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p class="note">Nota: La situación de las lenguas cambia con el tiempo. Los esfuerzos por enseñanza bilingüe y la documentación científica son claves para su conservación.</p>
+    </section>
+
+    <section id="festivales">
+      <h2>Festivales y prácticas culturales</h2>
+      <p>Las celebraciones reflejan la pluralidad: mezclas de cosmovisiones indígenas, rituales católicos heredados de la colonización, costumbres africanas y manifestaciones urbanas contemporáneas.</p>
+
+      <table class="tbl-costas stripe" aria-label="Tabla festivales">
+        <thead>
+          <tr><th>Festividad</th><th>Región</th><th>Descripción</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Carnaval (varias formas)</td>
+            <td>Costa y Sierra</td>
+            <td>Celebración con desfiles, agua, comparsas y costumbres locales; cada ciudad tiene matices propios.</td>
+          </tr>
+          <tr>
+            <td>Fiestas de la Mama Negra</td>
+            <td>Latacunga (Sierra)</td>
+            <td>Evento mestizo-sincrético con personajes, música, procesiones y símbolos de fertilidad y devoción.</td>
+          </tr>
+          <tr>
+            <td>Fiestas de San Juan</td>
+            <td>Regiones andinas y amazonía</td>
+            <td>Celebraciones locales ligadas a ciclos agrícolas y agua; atributos rituales y festivales comunitarios.</td>
+          </tr>
+          <tr>
+            <td>Semana Santa</td>
+            <td>Todo el país</td>
+            <td>Ritos religiosos con expresiones locales: procesiones, representaciones teatrales y gastronomía típica.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="gastronomia">
+      <h2>Gastronomía como expresión cultural</h2>
+      <p>La cocina ecuatoriana resume la hibridación cultural: productos andinos, pesca costera, ingredientes amazónicos y técnicas culinarias transmitidas en comunidades.</p>
+
+      <table class="tbl-galapagos stripe" aria-label="Tabla gastronomía">
+        <thead>
+          <tr><th>Plato</th><th>Región de origen</th><th>Ingredientes principales</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Ceviche</td>
+            <td>Costa</td>
+            <td>Pescado o marisco, limón, cebolla, cilantro.</td>
+          </tr>
+          <tr>
+            <td>Encebollado</td>
+            <td>Costa (Guayaquil)</td>
+            <td>Pescado, yuca, cebolla, cilantro — caldo sustancioso.</td>
+          </tr>
+          <tr>
+            <td>Locro de papa</td>
+            <td>Sierra</td>
+            <td>Papas, queso, aguacate, leche — sopa espesa y reconfortante.</td>
+          </tr>
+          <tr>
+            <td>Caldo de roca</td>
+            <td>Costa</td>
+            <td>Variedad de pescados y mariscos en un caldo sazonado.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="retos">
+      <h2>Retos, oportunidades y políticas públicas</h2>
+      <p>La pluriculturalidad enfrenta desafíos como la inequidad, la discriminación, la pérdida de lenguas y la presión sobre territorios indígenas por actividades extractivas. Sin embargo, hay también oportunidades: turismo comunitario, educación intercultural bilingüe y marcos legales que reconocen derechos colectivos.</p>
+
+      <p>Algunas medidas útiles para fortalecer la pluriculturalidad:</p>
+      <ul>
+        <li>Políticas de educación intercultural bilingüe con planes participativos.</li>
+        <li>Programas de documentación y revitalización lingüística.</li>
+        <li>Protección legal del territorio y consulta previa en proyectos extractivos.</li>
+        <li>Promoción del turismo comunitario y mercados para productos artesanales.</li>
+      </ul>
+
+      <p>La colaboración entre el Estado, organizaciones indígenas, comunidades afrodescendientes y la sociedad civil es clave para que la pluralidad sea una fuente de fortaleza y no de conflicto.</p>
+    </section>
+
+    <section id="bibliografia">
+      <h2>Bibliografía y recursos</h2>
+      <p>Para profundizar, busca fuentes académicas, publicaciones de organizaciones indígenas, y datos de institutos nacionales como el Instituto Nacional de Estadística y Censos (INEC) y ministerios relacionados.</p>
+
+      <table class="stripe" aria-label="Recursos">
+        <thead>
+          <tr><th>Tipo</th><th>Ejemplos</th><th>Uso</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Instituciones oficiales</td>
+            <td>INEC, Ministerio de Cultura</td>
+            <td>Datos estadísticos, políticas y normativa.</td>
+          </tr>
+          <tr>
+            <td>Organizaciones indígenas</td>
+            <td>Confederaciones y organizaciones locales</td>
+            <td>Voz comunitaria, proyectos de memoria y cultura.</td>
+          </tr>
+          <tr>
+            <td>Estudios académicos</td>
+            <td>Artículos, tesis y libros</td>
+            <td>Análisis históricos y sociolingüísticos.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>Si quieres, puedo adaptar este archivo a un formato lista para imprimir (PDF) o incluir imágenes y mapas locales con descripciones más detalladas.</p>
+    </section>
+
+    <footer>
+      <p>Archivo: <strong>pluriculturalidad-ecuador.html</strong> — Puedes descargar este archivo o copiar su contenido a tu editor web para publicarlo en tu hosting. <br>Créditos: contenido redactado para fines didácticos. Revisa fuentes oficiales y comunitarias para investigación o publicaciones formales.</p>
+    </footer>
+  </div>
+</body>
+</html>
